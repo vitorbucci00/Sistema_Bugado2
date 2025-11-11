@@ -1,8 +1,8 @@
 <?php
-// Conexão com o banco de dados
-$host = "localhost";
+// corrigi e coloquei tudo $server, pois estava um diferente do outro.
+$server = "localhost";
 $user = "root";
-$pass = "";
+$pass = "root";
 $db   = "manutencao";
 
 $conn = mysqli_connect($server, $user, $pass, $db);
